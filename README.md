@@ -1,5 +1,10 @@
 # 🏥 Enterprise Hospital Management System (HMS)
 
+| [Product showcase · 1:04](docs/videos/product-showcase.mp4?raw=true) | [Guided walkthrough · 3:54](docs/videos/product-walkthrough.mp4?raw=true) |
+| :---: | :---: |
+| [![One visit, from booking to payment](docs/videos/showcase.gif)](docs/videos/product-showcase.mp4?raw=true) | [![Reception checks in a patient on the queue board](docs/videos/walkthrough.gif)](docs/videos/product-walkthrough.mp4?raw=true) |
+| [Download MP4 · 35 MB](docs/videos/product-showcase.mp4?raw=true) | [Download MP4 · 47 MB](docs/videos/product-walkthrough.mp4?raw=true) · [English captions](docs/videos/product-walkthrough.srt) |
+
 [![Java 17](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![Spring Boot 3.3](https://img.shields.io/badge/Spring_Boot-3.3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![PostgreSQL 15](https://img.shields.io/badge/PostgreSQL-15-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)

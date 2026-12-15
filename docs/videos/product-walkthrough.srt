@@ -1,0 +1,229 @@
+1
+00:00:00,800 --> 00:00:03,381
+A hospital visit starts with a simple choice.
+
+2
+00:00:04,100 --> 00:00:05,700
+What happens after you book?
+
+3
+00:00:07,240 --> 00:00:10,099
+In Hospital Core, start in the doctor directory.
+
+4
+00:00:10,550 --> 00:00:13,750
+Search by name, then choose Check Slots to see
+the schedule.
+
+5
+00:00:15,140 --> 00:00:18,020
+Choose a doctor and a date to load the open
+times.
+
+6
+00:00:18,420 --> 00:00:21,257
+Here, the patient picks the first appointment of
+the morning.
+
+7
+00:00:22,150 --> 00:00:25,798
+The form checks for missing information before
+it sends the request.
+
+8
+00:00:26,140 --> 00:00:29,617
+A blank submission points us to the fields that
+need attention.
+
+9
+00:00:32,400 --> 00:00:34,960
+We’re using a fictional patient throughout this
+booking.
+
+10
+00:00:38,550 --> 00:00:41,835
+The patient adds an address and a short reason
+for the visit.
+
+11
+00:00:44,200 --> 00:00:47,848
+The summary on the right lets us double-check
+the doctor and time.
+
+12
+00:00:51,720 --> 00:00:55,325
+Once the booking goes through, the patient gets
+a confirmation code.
+
+13
+00:00:57,333 --> 00:01:00,683
+Now let’s switch to a different visit, already
+on today’s list.
+
+14
+00:01:01,500 --> 00:01:05,297
+Reception filters the waiting list to find the
+nine o’clock visit.
+
+15
+00:01:06,200 --> 00:01:08,931
+Check-in moves that appointment straight to the
+Ready tab.
+
+16
+00:01:11,400 --> 00:01:14,301
+The nurse selects the same patient on the intake
+board.
+
+17
+00:01:15,350 --> 00:01:18,230
+The case number and time help verify the
+handoff.
+
+18
+00:01:20,687 --> 00:01:24,804
+In Vital Signs, select the appointment before
+entering observations.
+
+19
+00:01:25,467 --> 00:01:28,389
+The nurse records blood pressure, temperature
+and pulse.
+
+20
+00:01:31,907 --> 00:01:36,344
+The remaining fields cover breathing, oxygen
+saturation, weight and height.
+
+21
+00:01:37,697 --> 00:01:41,579
+The save message identifies the patient and the
+recording time.
+
+22
+00:01:43,483 --> 00:01:46,363
+The doctor finds that patient on the daily
+schedule.
+
+23
+00:01:47,953 --> 00:01:51,409
+Starting the consultation changes the visit to
+In Progress.
+
+24
+00:01:52,920 --> 00:01:56,099
+In the record editor, the doctor documents the
+assessment.
+
+25
+00:01:58,600 --> 00:02:01,309
+A short note captures what came up during the
+visit.
+
+26
+00:02:04,550 --> 00:02:08,113
+Committing the record saves the entry and marks
+the appointment done.
+
+27
+00:02:10,867 --> 00:02:13,576
+Behind the scenes, two more teams have work to
+do.
+
+28
+00:02:14,717 --> 00:02:18,130
+In pharmacy, the glove supply is below its
+reorder level.
+
+29
+00:02:18,787 --> 00:02:21,987
+The team opens a new lot and identifies the
+supplier.
+
+30
+00:02:25,067 --> 00:02:29,483
+Twelve boxes arrived. The team enters the
+quantity and expiry date.
+
+31
+00:02:30,267 --> 00:02:33,509
+Saving the lot updates the stock count and the
+alert list.
+
+32
+00:02:37,007 --> 00:02:41,401
+For a separate completed visit, accounting
+filters for unpaid invoices.
+
+33
+00:02:41,641 --> 00:02:44,607
+Open the invoice, choose cash, and record the
+payment.
+
+34
+00:02:45,887 --> 00:02:48,319
+The drawer confirms that the balance is settled.
+
+35
+00:02:49,540 --> 00:02:51,844
+The revenue report counts paid invoices.
+
+36
+00:02:52,340 --> 00:02:55,092
+Switch to the monthly view to see the wider
+picture.
+
+37
+00:02:57,247 --> 00:02:58,804
+What can a patient see from home?
+
+38
+00:03:01,067 --> 00:03:04,544
+The patient portal separates upcoming visits
+from past ones.
+
+39
+00:03:05,917 --> 00:03:09,330
+This demo account has two appointments and no
+past visits.
+
+40
+00:03:11,700 --> 00:03:14,516
+Search the inbox by subject to find a follow-up.
+
+41
+00:03:16,000 --> 00:03:18,197
+Patients can read the conversation here.
+
+42
+00:03:20,123 --> 00:03:23,494
+Administrators use the staff directory to check
+access.
+
+43
+00:03:23,953 --> 00:03:27,153
+A search brings up the pharmacist’s role and
+account status.
+
+44
+00:03:28,873 --> 00:03:31,177
+In the audit log, filter by severity.
+
+45
+00:03:32,083 --> 00:03:36,393
+Each matching row lists the action, its target,
+and the reason it was logged.
+
+46
+00:03:38,100 --> 00:03:40,575
+Monitoring shows the database and queue are up.
+
+47
+00:03:41,650 --> 00:03:45,831
+Tracing is disabled in this demo, so the
+dashboard flags it for review.
+
+48
+00:03:48,230 --> 00:03:52,283
+From the first booking to the final note, each
+team can see what comes next.
